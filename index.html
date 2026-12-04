@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <meta name="description" content="Explore NpcScript and BP Editor, two Unity tools from genfx999.">
+  <link rel="canonical" href="https://genfx999.github.io/">
+  <title>Unity Tools by genfx999</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font: 100%/1.6 "Segoe UI", system-ui, sans-serif;
+      --page: #111318;
+      --panel: #1b2028;
+      --border: #394759;
+      --text: #f1f3f5;
+      --muted: #b9c4d0;
+      --accent: #70caef;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--text); background: radial-gradient(ellipse at 65% 0%, #203445, var(--page) 42rem); }
+    .shell { width: min(100% - 2.5rem, 72rem); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--border); background: #15181ee6; }
+    .publisher { margin-block: 0; padding-block: 1rem; color: var(--text); font-size: 1rem; font-weight: 750; }
+    main { padding-block: clamp(2.5rem, 7vw, 5.5rem); }
+    h1 { margin: 0 0 .75rem; font-size: clamp(2.9rem, 7.5vw, 5.6rem); line-height: 1; letter-spacing: -.07em; }
+    .intro { margin: 0 0 clamp(1.6rem, 4vw, 2.8rem); max-width: 62ch; color: var(--muted); font-size: clamp(1.06rem, 2vw, 1.23rem); }
+    .products { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 1.75rem); }
+    .product {
+      display: flex; flex-direction: column; min-width: 0; overflow: hidden;
+      color: inherit; text-decoration: none; background: var(--panel);
+      border: 1px solid var(--border); border-radius: .8rem; box-shadow: 0 .9rem 2.8rem #0005;
+    }
+    .product:hover { border-color: var(--accent); }
+    .product:focus-visible { outline: 2px solid var(--accent); outline-offset: .25rem; }
+    .product img { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; background: #151a22; border-bottom: 1px solid var(--border); }
+    .product-copy { display: flex; flex: 1; flex-direction: column; padding: clamp(1.1rem, 2.8vw, 1.8rem); }
+    h2 { margin: 0 0 .5rem; font-size: clamp(1.6rem, 4vw, 2.5rem); line-height: 1.14; letter-spacing: -.045em; }
+    .product-copy p { margin: 0 0 1.15rem; color: var(--muted); max-width: 44ch; }
+    .action { margin-top: auto; color: var(--accent); font-weight: 700; text-underline-offset: .2em; }
+    .product:hover .action, .product:focus-visible .action { text-decoration: underline; }
+    @media (max-width: 43rem) { .products { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <header><p class="shell publisher">genfx999</p></header>
+  <main class="shell">
+    <h1>Tools for Unity</h1>
+    <p class="intro">Script characters and cutscenes, or build modular environments you can save as editable prefabs.</p>
+    <div class="products">
+      <a class="product" href="https://genfx999.github.io/npcscript/" aria-labelledby="npcscript-title">
+        <img src="npcscript.jpg" width="1200" height="656" alt="NpcScript Program Editor showing a dialogue program with branching choices">
+        <div class="product-copy">
+          <h2 id="npcscript-title">NpcScript</h2>
+          <p>A visual scripting toolkit for NPC dialogue, character behavior, and cinematic cutscenes.</p>
+          <span class="action">Visit NpcScript</span>
+        </div>
+      </a>
+      <a class="product" href="https://genfx999.github.io/bpeditor/" aria-labelledby="bpeditor-title">
+        <img src="bp-editor.jpg" width="1200" height="800" alt="BP Editor viewport showing a modular stone courtyard with crenellations and a cylindrical tower">
+        <div class="product-copy">
+          <h2 id="bpeditor-title">BP Editor</h2>
+          <p>Build modular 3D structures on straight and curved grids, then export them as Unity prefabs.</p>
+          <span class="action">Visit BP Editor</span>
+        </div>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
